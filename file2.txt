@@ -1,0 +1,6 @@
+The purpose of this document is to provide dummy content
+for testing text-based operations. This includes file uploads,
+downloads, parsing, indexing, and display testing.
+
+The content here does not represent real data.
+It is intentionally generic and reusable.
